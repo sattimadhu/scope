@@ -38,7 +38,8 @@ const ContactSection = () => {
 
             <div className="flex justify-center space-x-6 mb-4">
               <motion.a
-                href="#"
+                href="http://instagram.com/"
+                target='blank'
                 whileHover={{ scale: 1.1 }}
                 whileTap={{ scale: 0.95 }}
                 className="w-12 h-12 bg-gradient-to-r from-pink-500 to-red-500 rounded-lg flex items-center justify-center text-white hover:shadow-lg hover:shadow-pink-500/50 transition-all duration-300"
@@ -46,7 +47,8 @@ const ContactSection = () => {
                 <Instagram className="w-6 h-6" />
               </motion.a>
               <motion.a
-                href="linkedin.com/in/madhu2007"
+                href="https://linkedin.com/"
+                target='blank'
                 whileHover={{ scale: 1.1 }}
                 whileTap={{ scale: 0.95 }}
                 className="w-12 h-12 bg-gradient-to-r from-blue-500 to-cyan-500 rounded-lg flex items-center justify-center text-white hover:shadow-lg hover:shadow-blue-500/50 transition-all duration-300"
@@ -54,7 +56,7 @@ const ContactSection = () => {
                 <Linkedin className="w-6 h-6" />
               </motion.a>
               <motion.a
-                href="mailto:madhusatti2007@gmail.com"
+                href="mailto:scope.svec@gmail.com"
                 target='blank'
                 whileHover={{ scale: 1.1 }}
                 whileTap={{ scale: 0.95 }}
